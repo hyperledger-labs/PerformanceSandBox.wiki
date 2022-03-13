@@ -1,4 +1,5 @@
-Welcome to the PerformanceSandBox wiki!
+Q: May I use my own container?
+Q: Yes, from design, you are able to upload your own image to k8s, either by your own k8s or use `load_image` feature to upload your own image to kind. So far the limitation is you should use same tag as overwrite of existing images.
 
 Q: May I use my own k8s?
 A: Yes, you are able to use your own k8s as infrastructure. 
