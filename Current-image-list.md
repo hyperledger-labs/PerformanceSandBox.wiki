@@ -1,3 +1,4 @@
+```
 k8s.gcr.io/prometheus-adapter/prometheus-adapter:v0.9.1
 k8s.gcr.io/kube-state-metrics/kube-state-metrics:v2.3.0
 quay.io/brancz/kube-rbac-proxy:v0.11.0
@@ -24,3 +25,4 @@ couchdb:3
 redis:6.2.5
 ghcr.io/hyperledger/fabric-rest-sample
 hyperledger/caliper:0.5.0
+```
